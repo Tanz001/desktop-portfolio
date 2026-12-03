@@ -1,0 +1,102 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1480 >>
+stream
+BT
+/F2 22 Tf
+48 736 Td
+(TANZEEL QAISER) Tj
+/F1 11 Tf
+0 -20 Td
+(Software Engineer  |  Lahore, Pakistan  |  tanzeel.qaiser@tanzos.dev) Tj
+0 -15 Td
+(github.com/tanzeelqaiser  |  linkedin.com/in/tanzeelqaiser) Tj
+0 -28 Td
+/F2 13 Tf
+(SUMMARY) Tj
+/F1 10 Tf
+0 -16 Td
+(Full-stack software engineer with 4+ years of experience building fast React/TypeScript interfaces,) Tj
+0 -14 Td
+(resilient Node.js and Python backends, and accessible design systems.) Tj
+0 -26 Td
+/F2 13 Tf
+(EXPERIENCE) Tj
+/F2 11 Tf
+0 -18 Td
+(Senior Full-Stack Engineer - Northstar Labs  (2024 - Present)) Tj
+/F1 10 Tf
+0 -14 Td
+(- Leading core React, TypeScript, and Node.js architecture serving 80k+ monthly active users.) Tj
+0 -14 Td
+(- Reduced dashboard p95 load latency by 54% through query tuning and streaming updates.) Tj
+/F2 11 Tf
+0 -22 Td
+(Software Engineer - KiteStack Cloud  (2022 - 2024)) Tj
+/F1 10 Tf
+0 -14 Td
+(- Built real-time CI/CD deployment pipelines and PostgreSQL telemetry ingestion workers.) Tj
+0 -14 Td
+(- Authored a shared WCAG AA accessible UI component library across 5 product teams.) Tj
+/F2 11 Tf
+0 -22 Td
+(Junior Frontend Engineer - PixelForge Studio  (2021 - 2022)) Tj
+/F1 10 Tf
+0 -14 Td
+(- Shipped interactive data visualization dashboards and responsive web portals.) Tj
+0 -26 Td
+/F2 13 Tf
+(SELECTED PROJECTS) Tj
+/F1 10 Tf
+0 -16 Td
+(- PulseBoard: Real-time deployment observability & latency analytics (React, TS, Node, Postgres)) Tj
+0 -14 Td
+(- PocketLedger: Offline-first group expense splitting mobile app (React Native, SQLite, TS)) Tj
+0 -14 Td
+(- CodeLens AI: AST-powered codebase dependency visualizer & PR reviewer (Python, FastAPI, TS)) Tj
+0 -14 Td
+(- GridKit UI: Open-source neo-brutalist React component library, 640+ GitHub stars) Tj
+0 -26 Td
+/F2 13 Tf
+(EDUCATION) Tj
+/F1 10 Tf
+0 -16 Td
+(B.S. Computer Science - FAST-NUCES, Lahore (2019 - 2023) | Dean's List) Tj
+0 -26 Td
+/F2 13 Tf
+(SKILLS) Tj
+/F1 10 Tf
+0 -16 Td
+(TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, Python, FastAPI, PostgreSQL, Docker, AWS, Git) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001773 00000 n 
+0000001841 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1914
+%%EOF

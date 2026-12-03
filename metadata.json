@@ -1,0 +1,6 @@
+{
+  "name": "TanzOS — Tanzeel Qaiser Portfolio",
+  "description": "An interactive desktop operating system portfolio for Software Engineer Tanzeel Qaiser. Explore projects, terminal commands, an engineer's field notebook, retro games, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
